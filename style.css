@@ -23,7 +23,6 @@ body {
     align-items: center;
 }
 
-/* ব্যাকগ্রাউন্ডের রঙিন বৃত্তগুলো */
 .shape {
     position: absolute;
     border-radius: 50%;
@@ -157,4 +156,5 @@ h2 {
     text-transform: uppercase;
     font-weight: bold;
     letter-spacing: 2px;
+
 }
